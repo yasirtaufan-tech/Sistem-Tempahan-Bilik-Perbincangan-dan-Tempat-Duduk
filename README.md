@@ -27,10 +27,51 @@ The system aims to provide students with a convenient platform to check facility
 - To reduce time spent on manual reservations
 
 
-## Team Members And Roles
+## 3. System Scope
+
+- Discussion Room Reservation
+
+- Individual Study Seat Reservation
+
+- User and Authentication Management
+
+- Reservation Monitoring
+
+- Reports and Notifications
 
 
-| Name | Matric No. | Github Username | Roles |
+## 4. Main System Modules
+
+| Module | Function |
+|---|---|
+| Room Booking Management | Manage discussion room reservations |
+| Seat Reservation Management | Manage individual study seat reservations |
+| User & Authentication Management | Manage user accounts and login |
+| Monitoring, Reports & Notifications | Monitor reservations and manage reports and notifications |
+
+## 5. System Workflow
+
+1. User login into the system.
+
+2. User selects a discussion room or study seat.
+
+3. System displays facility availability.
+
+4. User submits a reservation.
+
+5. System validates and records the reservation.
+
+6. User views reservation details and receives reservation confirmation 
+
+## 6. Repository Structure
+
+
+
+
+## 7. Team Members And Roles
+
+
+| Name | Matric No. | Github nUsername | Roles |
 |---|---|---|---|
 | MUHAMMAD YASIR BIN AHMAD TAUFAN  | S86774 | yasirtaufan-tech | Room Booking Management  |
 | MUHAMMAD MAZUKI BIN ANUAR  |S85160  | Mazuki06 | Seat Reservation Management  |
