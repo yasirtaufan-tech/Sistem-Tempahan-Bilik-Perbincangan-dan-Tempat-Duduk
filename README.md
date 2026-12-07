@@ -65,6 +65,10 @@ The system aims to provide students with a convenient platform to check facility
 
 ## 6. Repository Structure
 
+- **Milestone-1:** Contains system requirements and use case modeling documents.
+- **Milestone-2:** Contains system design documents, including user interface designs.
+- **Evidence:** Stores evidence of requirement gathering and project progress.
+- **Report:** Contains the final project report.
 
 
 
