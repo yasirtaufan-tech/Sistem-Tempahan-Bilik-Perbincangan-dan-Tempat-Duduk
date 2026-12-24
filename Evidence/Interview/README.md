@@ -30,7 +30,7 @@ This approach allowed the team to communicate directly with the stakeholders and
 - **Team:** Group 05
 - **Location:** Perpustakaan Sultanah Nur Zahirah (PSNZ), UMT
 - **Method:** Face-to-face interview
-- **Interview Date:** [Insert interview date]
+- **Interview Date:** 12/10/2026
 
 ### 4. Information Gathering
 
